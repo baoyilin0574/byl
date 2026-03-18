@@ -47,6 +47,13 @@ DEEPSEEK_API_KEY=sk-xxxxxxxxxxxxxxxx
 GEMINI_API_KEY=AIzac...
 ```
 
+### 示例 4：使用 MiniMax 官方接口
+```env
+# 填入你在 MiniMax 平台申请的 API Key（https://platform.minimaxi.com）
+MINIMAX_API_KEY=eyJhbGci...
+```
+*提示：仅需这一行，系统会自动识别并默认使用 MiniMax-M1 模型。同一个 Key 也可以同时用于新闻搜索。*
+
 > **恭喜！小白读到这里就可以去运行程序了！**
 > 想测测看通没通？在主目录打开命令行输入：`python test_env.py --llm`
 
