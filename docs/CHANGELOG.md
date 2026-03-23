@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### 新功能
+
+- 🧾 **mian函数增加 --img-path -txt-path 字段** — 使用`python main.py --txt-path test.txt`,`python main.py --image-path test.jpg` 可直接使用识别图片或文字功能来进行对识别出的股票进行分析，`python main.py --image-path test.jpg --stocks 600519`表示加上手动配置的
 ### 改进
 
 - 🖥️ **Dashboard 面板统一化（PR7-2）** — 新增 `DashboardPanelHeader` 和 `DashboardStateBlock` 作为历史、报告、资讯、任务和透明度等面板的通用组件；统一了各面板标题层级、加载/空态/错误态和 CSS 变量 token。
